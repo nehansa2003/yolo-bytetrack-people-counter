@@ -225,7 +225,7 @@ The application validates uploaded videos before processing.
 |---|---|
 | Supported format | MP4 |
 | Maximum file size | 25 MB |
-| Maximum duration | 15 seconds |
+| Maximum duration | 180 seconds |
 | Maximum resolution | 1280 × 720 |
 
 The application checks video metadata and displays an appropriate validation message when the uploaded video does not meet the requirements.
