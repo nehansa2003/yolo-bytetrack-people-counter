@@ -1,7 +1,7 @@
 streamlit
 ultralytics
 opencv-python-headless==4.10.0.84
-numpy==2.0.2
+numpy==1.26.4
 pandas
+pyarrow==17.0.0
 lap
-pyarrow
