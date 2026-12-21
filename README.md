@@ -6,8 +6,8 @@ The application uses YOLO26 for person detection and ByteTrack for multi-object 
 
 ## 1. Project Links
 
-- **Hosted Application:** [Add your deployed Streamlit application URL]
-- **Source Code Repository:** [Add your GitHub repository URL]
+- **Hosted Application:** (https://people-counter-webtezza.streamlit.app/)
+- **Source Code Repository:** (https://github.com/nehansa2003/yolo-bytetrack-people-counter/edit/main)
 - **Developer:** Nehansa Wijewardhana
 
 The hosted application is intended to be accessible to the recruitment team for testing and evaluation.
@@ -262,8 +262,8 @@ Expected counts should be established by manually reviewing and annotating the v
 
 | Test video | Expected IN | Actual IN | Expected OUT | Actual OUT |
 |---|---:|---:|---:|---:|
-| CCTV Demo | To be verified | 14 | To be verified | 7 |
-| People Walking | To be verified | 22 | To be verified | 19 |
+| CCTV Demo | 11 | 14 | 8 | 7 |
+| People Walking | 34 | 22 | 33 | 19 |
 
 **Note:** Actual counts are based on the crossing events recorded by the application. Expected counts must be independently verified against the original video footage before final submission.
 
